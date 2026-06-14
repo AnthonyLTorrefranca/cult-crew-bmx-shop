@@ -1,4 +1,4 @@
-import React from 'react'
+// import React from 'react'
 import './Product_Card.css' 
 
 export default function Product_Card({title, price, image}) {
